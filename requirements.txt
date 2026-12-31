@@ -1,8 +1,0 @@
-matplotlib
-seaborn
-numpy
-pandas
-pymannkendall
-plotly
-tqdm
-imageio[ffmpeg]
